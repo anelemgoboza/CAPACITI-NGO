@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t2">
+  <title id="t2">Mentor icon</title>
+  <circle cx="12" cy="8" r="3" fill="#9c54e9"/>
+  <path d="M5 20c0-3.3 2.7-6 7-6s7 2.7 7 6" fill="#2575fc" opacity="0.18"/>
+  <path d="M5 20c0-3.3 2.7-6 7-6s7 2.7 7 6" stroke="#2575fc" stroke-width="1.2" fill="none"/>
+</svg>

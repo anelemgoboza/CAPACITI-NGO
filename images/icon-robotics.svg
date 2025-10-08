@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t3">
+  <title id="t3">Robotics icon</title>
+  <rect x="4" y="7" width="16" height="10" rx="2" fill="#f3e8ff" stroke="#9c54e9" stroke-width="1.2"/>
+  <circle cx="9" cy="12" r="1" fill="#9c54e9"/>
+  <circle cx="15" cy="12" r="1" fill="#2575fc"/>
+</svg>

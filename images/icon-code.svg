@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t1">
+  <title id="t1">Code icon</title>
+  <rect width="100%" height="100%" fill="#fff0"/>
+  <path d="M8.5 16.5L3 12l5.5-4.5" stroke="#6a11cb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M15.5 16.5L21 12l-5.5-4.5" stroke="#2575fc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
